@@ -1,0 +1,615 @@
+.merriweather-font1 {
+    font-family: "Merriweather", serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+.inter-font2> {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+}
+
+* {
+    margin: 0;
+}
+
+/*shared styles */
+
+.text-center {
+    text-align: center;
+}
+
+header section {
+    margin-bottom: 80px;
+}
+
+
+
+/*banner section styles*/
+
+
+.banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner-container {
+
+    background-image: linear-gradient(180.00deg, rgba(7, 2, 17, 1), rgba(7, 2, 17, 0) 100%), url('../images/Banner\ Image.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 1000px;
+    height: 400px;
+    margin-top: 40px;
+    border-radius: 16px;
+
+
+}
+
+.banner-container p {
+    font-family: "Merriweather", serif;
+    font-size: 32px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 1);
+    font-family: sans-serif;
+    text-align: center;
+    margin-top: 118px;
+}
+
+.banner-container h1 {
+
+    font-family: "Merriweather", serif;
+    color: rgba(255, 255, 255, 1);
+
+    font-size: 64px;
+    font-weight: 900;
+    text-align: center;
+    width: 632px;
+    padding: 14px 125px 118px;
+}
+
+
+/*discount section styles*/
+.discount-section {
+    height: auto;
+}
+
+.discount-img img {
+    width: 600px;
+    height: 330px;
+}
+
+.discount-text h1,
+h2 {
+    margin-bottom: 32px;
+
+}
+
+.discount-text h1 {
+    color: rgba(255, 0, 0, 1);
+
+    font-family: "Inter", sans-serif;
+    font-size: 80px;
+    font-weight: 700;
+    line-height: 106px;
+    letter-spacing: 0%;
+}
+
+.discount-text h2 {
+    color: rgba(7, 2, 17, 1);
+
+    font-family: "Inter", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 58px;
+
+}
+
+.discount-text p {
+    margin-bottom: 14px;
+    font-size:
+
+        color: rgba(255, 0, 0, 1);
+
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+    line-height: 29px;
+    letter-spacing: 0%;
+
+}
+
+
+
+/*main strat here*/
+/*welcome section styles*/
+main section {
+    margin: 80px 140px;
+
+}
+
+.welcome-section {
+
+    width: 1000px;
+    height: 400px;
+    background-image: linear-gradient(90.00deg, rgba(7, 2, 17, 1), rgba(7, 2, 17, 0) 100%), url('../images/Vectorrr.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 16px;
+}
+
+.welcome-container {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: auto;
+
+}
+
+.overly-img img {
+    width: 214px;
+    height: 300px;
+    padding-top: 46px;
+    padding-right: 92px;
+    padding-bottom: 46px;
+
+}
+
+.welcome-text h2 {
+    color: rgba(255, 255, 255, 1);
+
+    font-family: "Merriweather", serif;
+    font-size: 60px;
+    font-weight: 900;
+    line-height: 80px;
+    letter-spacing: 11%;
+    padding-left: 84px;
+}
+
+
+.welcome-text p {
+    color: rgba(255, 255, 255, 0.8);
+    width: 0 auto;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    letter-spacing: 0%;
+    padding-left: 84px;
+}
+
+.welcome-text button {
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0%;
+    margin-left: 84px;
+    margin-top: 24px;
+    text-transform: uppercase;
+}
+
+
+/*event info srction styles */
+
+.event-info-section {
+    width: 1000px;
+    height: 322px;
+    border-radius: 16px;
+    background: linear-gradient(180.00deg, rgba(255, 0, 0, 0.1), rgba(255, 0, 0, 0) 100%);
+
+}
+
+.event-info p {
+    width: auto;
+    font-family: "Inter", sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 56px;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    padding: 67px 200px 0px;
+    margin-bottom: 46px;
+    line-height: 36px;
+}
+
+.event-red {
+    color: red;
+}
+
+.btn-primary {
+    color: rgba(255, 255, 255, 1);
+    width: 100px;
+    padding: 14px 30px;
+    border-radius: 10px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: rgba(255, 0, 0, 1);
+
+
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 18px;
+    letter-spacing: 0%;
+    text-transform: uppercase;
+}
+
+
+
+
+/*happy section styles */
+.happy-section {
+    width: 1000px;
+    height: 316px;
+    margin: 0 auto;
+}
+
+.happy-container {
+    display: flex;
+    justify-content: space-around;
+
+
+}
+
+.happy-box1 h5 {
+    color: rgba(255, 0, 0, 1);
+
+    font-family: "Inter", sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 22px;
+    letter-spacing: 0%;
+    margin-top: 70px;
+}
+
+.happy-box1 h2 {
+    color: rgba(7, 2, 17, 1);
+
+    font-family: "Merriweather", serif;
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 40px;
+    letter-spacing: 0%;
+
+    text-transform: capitalize;
+    margin-top: 10px;
+}
+
+.happy-box1 p {
+    width: 365px;
+    color: rgba(7, 2, 17, 0.6);
+
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    letter-spacing: 0%;
+    margin-top: 14px;
+}
+
+.happy-box2 img {
+    width: 242px;
+    height: 242px;
+    padding: 28px;
+    margin: 0 70px 30px 0;
+}
+
+.box2-ring {
+    border: 10px solid red;
+    border-radius: 50%
+}
+
+.happy-box3 h2 {
+    color: rgba(255, 0, 0, 1);
+
+    font-family: "Inter", sans-serif;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 46px;
+    letter-spacing: 0%;
+    margin-top: 70px;
+    margin-bottom: 10px;
+}
+
+.happy-box3 p {
+    color: rgba(7, 2, 17, 0.6);
+
+    width: 260px;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: left;
+}
+
+.happy-box3 img {
+    width: 92px;
+    height: 92px;
+    margin-top: 25px;
+}
+
+
+
+/*sale section styles start here */
+
+.sale-section {
+    width: 1000px;
+}
+
+.text-sale-title {
+    color: rgba(7, 2, 17, 1);
+
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: 0%;
+    margin-bottom: 10px;
+
+}
+
+.text-sale-heading {
+    font-family: "Merriweather", serif;
+    font-size: 68px;
+    font-weight: 900;
+    line-height: 60px;
+    letter-spacing: 0%;
+    margin-bottom: 18px;
+}
+
+.text-sale-description {
+    color: rgba(7, 2, 17, 0.6);
+
+    font-family: "Inter", sans-serif;
+    width: 660px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 26px;
+    letter-spacing: 0%;
+    margin: 0 auto;
+}
+
+.sale-section .red-bg {
+    background: red;
+}
+
+.sale-container {
+    display: flex;
+    margin: 0 auto;
+}
+
+.discount-sticker {
+    width: 150px;
+    height: 150px;
+    position: relative;
+    top: 150px;
+    left: 250px;
+}
+
+.gift-box {
+    width: 450px;
+    height: 386px;
+    position: relative;
+    top: 140px;
+    left: 100px;
+    box-shadow: rgba(7, 2, 17, 0.6);
+
+}
+
+.red-bg {
+    width: 1000px;
+    height: 155px;
+    border-radius: 4px;
+    background-color: 20px solid red;
+
+}
+
+
+/*gift section styles start here*/
+.gift-section {
+    width: 1000px;
+    height: 780px;
+}
+
+.gift-section-text h5 {
+    color: rgba(255, 0, 0, 1);
+
+    font-family: "Inter", sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 18px;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.gift-section-text h2 {
+    color: rgba(7, 2, 17, 1);
+
+    font-family: "Merriweather" serif;
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 40px;
+    letter-spacing: 0%;
+    margin-bottom: 13px;
+    text-align: left;
+    text-transform: capitalize;
+}
+
+.gift-section-text p {
+    color: rgba(7, 2, 17, 0.6);
+
+    font-family: "Inter", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0%;
+    text-align: left;
+    margin-bottom: 32px;
+}
+
+
+
+
+
+
+.gift-img-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: space-evenly;
+}
+
+.gift-item img {
+    width: 310px;
+    height: 300px;
+}
+
+/* subscribe section styles start here*/
+
+
+.subscribe-section {
+    width: 1000px;
+    height: 412px;
+    border-radius: 16px;
+    background: rgba(255, 0, 0, 0.05);
+}
+
+.subscribe-container img {
+    width: 100px;
+    height: 100px;
+    margin-top: 54px;
+    margin-bottom: 26px;
+}
+
+.subscribe-container h2 {
+    color: rgba(7, 2, 17, 1);
+
+    font-family: "Merriweather", serif;
+    font-size: 44px;
+    font-weight: 900;
+    letter-spacing: 0%;
+    text-transform: capitalize;
+    margin-bottom: 14px;
+}
+
+.subscribe-container p {
+    color: rgba(7, 2, 17, 0.6);
+
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: 0%;
+    width: 700px;
+    margin: 0 auto;
+    margin-bottom: 32px;
+}
+
+.subscribe-data {
+    display: flex;
+    justify-content: center;
+    width: auto;
+    height: 48px;
+    margin: 0 auto;
+    margin-bottom: 50px;
+}
+
+.subscribe-section input[type="email"] {
+    border: none;
+    width: 300px;
+    background: rgba(255, 255, 255, 1);
+    border-radius: 50px 0px 0px 50px;
+    border: none;
+    padding-left: 30px;
+}
+
+.subscribe-section input[type="button"] {
+    border: none;
+    background-color: rgba(255, 0, 0, 1);
+    color: #FFFFFF;
+    border-radius: 0px 50px 50px 0px;
+    padding: 0 30px;
+    width: 140px;
+}
+
+
+
+/*footer styles section start here*/
+
+.footer-section {
+    width: auto;
+    height: 450px;
+    background-color: rgba(7, 2, 17, 1);
+}
+
+
+.footer-info {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px 120px 0px;
+    margin-bottom: 32px;
+}
+
+
+.footer-address {
+    color: rgba(255, 255, 255, 1);
+    width: 250px;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+    letter-spacing: 0%;
+}
+
+.footer-mobile>a {
+    color: white;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 26px;
+    letter-spacing: 0%;
+}
+
+.social-container {
+
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    padding: 32px;
+    margin-bottom: 36px;
+}
+
+.social-container a img {
+    width: 42px;
+    height: 42px;
+}
+
+.footer-last {
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 120px 0px;
+}
+
+.footer-last p {
+
+    color: rgba(255, 255, 255, 1);
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0%;
+}
+.footer-section input[type="button"]{
+    background: black;
+    color: white;
+    border: none;
+}
